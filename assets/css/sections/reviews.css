@@ -1,0 +1,47 @@
+    /* ── REVIEWS ── */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(32rem, 1fr));
+      gap: 2.4rem;
+    }
+
+    .review-card {
+      background: var(--card); border: 1px solid var(--border);
+      padding: 3.2rem; position: relative;
+    }
+
+    .review-card::before {
+      content: '"';
+      font-family: 'Playfair Display', serif;
+      font-size: 8rem; line-height: 1;
+      color: var(--gold); opacity: 0.15;
+      position: absolute; top: 1rem; left: 2rem;
+    }
+
+    .review-text {
+      font-size: 1.5rem; color: var(--text-muted);
+      line-height: 1.8; margin-bottom: 2.4rem;
+      position: relative; z-index: 1;
+    }
+
+    .review-footer {
+      display: flex; align-items: center; gap: 1.6rem;
+    }
+
+    .review-avatar {
+      width: 5rem; height: 5rem; border-radius: 50%;
+      object-fit: cover; border: 2px solid var(--border-strong);
+    }
+
+    .review-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.7rem; font-weight: 700; color: var(--text);
+    }
+
+    .review-stars {
+      display: flex; gap: 0.3rem; margin-top: 0.3rem;
+    }
+
+    .star { color: var(--gold); font-size: 1.4rem; }
+    .star.empty { color: var(--text-dim); }
+

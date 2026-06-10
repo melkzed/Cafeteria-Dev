@@ -1,0 +1,13 @@
+    /* ── MAP ── */
+    .address-section { text-align: center; }
+
+    .map-wrap {
+      position: relative; overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .map-wrap iframe {
+      display: block; width: 100%;
+      height: 500px;
+    }
+

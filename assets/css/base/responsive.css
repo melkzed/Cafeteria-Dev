@@ -1,0 +1,32 @@
+    /* Responsive */
+    @media (max-width: 900px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .about-img-badge { right: 1rem; bottom: 1rem; }
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+      .hero h1 { font-size: 4rem; }
+      .hero-stats { gap: 2.4rem; }
+      .steam-container {
+        right: 2rem;
+        bottom: 2rem;
+        width: 22rem;
+      }
+      .product-modal {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .navbar { display: none; }
+      .footer-inner { grid-template-columns: 1fr; }
+      .form-row.two { grid-template-columns: 1fr; }
+      .order-context { grid-template-columns: 1fr; }
+      .steps-bar .step-label { display: none; }
+      .steam-container {
+        display: none;
+      }
+      .menu-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+

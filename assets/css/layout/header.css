@@ -1,0 +1,76 @@
+    /* ── HEADER ── */
+    .header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      background: rgba(10,10,15,0.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1400px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.6rem 3rem;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem; font-weight: 900;
+      letter-spacing: 0.3rem; color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .logo span { color: var(--text); font-weight: 400; font-style: italic; }
+
+    .navbar { display: flex; gap: 0.4rem; }
+
+    .navbar a {
+      font-size: 1.4rem; font-weight: 500;
+      color: var(--text-muted); letter-spacing: 0.05rem;
+      padding: 0.8rem 1.4rem; border-radius: 2rem;
+      text-transform: uppercase;
+    }
+
+    .navbar a:hover {
+      color: var(--gold); background: rgba(211,173,127,0.08);
+    }
+
+    .header-actions { display: flex; align-items: center; gap: 1.2rem; }
+
+    .search-btn, .cart-btn {
+      display: flex; align-items: center; justify-content: center;
+      width: 4.2rem; height: 4.2rem; border-radius: 50%;
+      background: rgba(211,173,127,0.08); cursor: pointer;
+      border: 1px solid var(--border);
+    }
+
+    .search-btn:hover, .cart-btn:hover {
+      background: rgba(211,173,127,0.18); border-color: var(--gold);
+    }
+
+    .cart-btn { position: relative; }
+
+    .cart-count {
+      position: absolute; top: -0.4rem; right: -0.4rem;
+      background: var(--gold); color: var(--black);
+      font-size: 1.1rem; font-weight: 700;
+      width: 1.9rem; height: 1.9rem; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; transform: scale(0);
+    }
+
+    .cart-count.visible {
+      opacity: 1; transform: scale(1);
+    }
+
+    .cart-count.bump {
+      animation: bump 0.3s ease;
+    }
+
+    @keyframes bump {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.5); }
+      100% { transform: scale(1); }
+    }
+
+    svg-icon { display: flex; }
+
